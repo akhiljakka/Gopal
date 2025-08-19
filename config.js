@@ -1,6 +1,6 @@
 export default {
   name: "Naga Sai Gopal Kolluru",
-  title: "Finance & FP&A Analyst",
+  title: "FP&A and Jr. Controller",
   contact: {
     phone: "+39 3315050127",
     email: "saigopal.klu@gmail.com",
@@ -46,12 +46,18 @@ export default {
     }
   ],
   certifications: [
-    { label: "Accounting for Book-keepers" },
-    { label: "Advanced Financial Modeling" },
-    { label: "Business & Financial Ratios" },
-    { label: "Excel for Finance" },
-    { label: "Corporate Finance" },
-    { label: "Real Estate Financial Modeling" }
+    { label: "Accounting for Book-keepers",
+      url: "" },
+    { label: "Advanced Financial Modeling",
+      url: ""  },
+    { label: "Business & Financial Ratios",
+      url: ""  },
+    { label: "Excel for Finance",
+      url: ""  },
+    { label: "Corporate Finance",
+      url: ""  },
+    { label: "Real Estate Financial Modeling",
+      url: ""  }
   ],
   experience: [
     {
